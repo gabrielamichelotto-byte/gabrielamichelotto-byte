@@ -6,6 +6,8 @@ Today I work remotely for an international design studio. I manage its sales pip
 
 Everything I've created and developed started with the same goal: **to make my client's daily life easier, and to make AI easier to use and more accessible.**
 
+I don't write code on my own. I build everything with generative AI (Claude): I bring the business experience, the customer's problem and the rules, the AI writes the code, and I test and validate every result.
+
 ## My path, project by project
 
 **1. Understanding the business with data** · [Toronto LTDA — B2B BI](https://github.com/gabrielamichelotto-byte/toronto-ltda) · [dashboard](https://gabrielamichelotto-byte.github.io/toronto-ltda/)
